@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d20">
+  <meta name="description" content="Inscripciones abiertas a las clases de Comedia Musical de Clases con Agus en Lanús.">
+  <title>Clases con Agus | Comedia Musical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="curtain curtain-left" aria-hidden="true"></div>
+  <div class="curtain curtain-right" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Clases con Agus, inicio"><span class="brand-star">✦</span> CLASES CON AGUS</a>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre">Las clases</a>
+      <a href="#info">Horarios</a>
+      <a class="nav-cta" href="#inscripcion">Inscribirme</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> INSCRIPCIONES ABIERTAS <span></span></p>
+        <h1>Tu lugar<br>está <em>en escena.</em></h1>
+        <p class="hero-lead">Descubrí el mundo del teatro musical: cantá, bailá, actuá y animate a contar historias.</p>
+        <a class="button button-gold" href="#inscripcion">Quiero anotarme <span aria-hidden="true">→</span></a>
+        <p class="hero-note">Clases para chicos y chicas a partir de los 7 años.</p>
+      </div>
+      <div class="hero-art" aria-label="Inspiración de los grandes musicales de Broadway">
+        <div class="spotlight"></div>
+        <div class="marquee">
+          <span class="marquee-top">WELCOME TO THE SHOW</span>
+          <div class="marquee-title">MUSICAL</div>
+          <div class="marquee-bottom">SING · DANCE · ACT</div>
+        </div>
+        <div class="stage-floor"></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+      </div>
+      <div class="hero-bottom"><span>UNA EXPERIENCIA ARTÍSTICA</span><span>LANÚS · BUENOS AIRES</span></div>
+    </section>
+
+    <section class="about section-wrap" id="sobre">
+      <div class="section-kicker">01 / DESCUBRÍ EL MUSICAL</div>
+      <div class="about-grid">
+        <div>
+          <h2>¿Qué es el<br><em>teatro musical?</em></h2>
+        </div>
+        <div class="about-text">
+          <p>El teatro musical es un universo donde la música, la danza y la actuación se unen para contar historias. Cada canción, movimiento y personaje forma parte de algo más grande: ¡un espectáculo!</p>
+          <p>En las clases exploramos las tres disciplinas de manera integrada, con especial atención al movimiento y la danza, para desarrollar la expresión, la creatividad, la confianza y el trabajo en equipo.</p>
+        </div>
+      </div>
+      <div class="disciplines">
+        <article class="discipline-card"><span class="number">01</span><span class="discipline-icon">♫</span><h3>Canto</h3><p>Voz, musicalidad e interpretación de canciones.</p></article>
+        <article class="discipline-card featured"><span class="number">02</span><span class="discipline-icon">✧</span><h3>Danza</h3><p>Movimiento, coreografías, ritmo y expresión corporal.</p></article>
+        <article class="discipline-card"><span class="number">03</span><span class="discipline-icon">◉</span><h3>Actuación</h3><p>Creación de personajes, escenas e historias.</p></article>
+      </div>
+    </section>
+
+    <section class="details" id="info">
+      <div class="details-inner">
+        <div class="section-kicker">02 / VENÍ A SER PARTE</div>
+        <h2>La próxima historia<br><em>puede ser la tuya.</em></h2>
+        <div class="detail-list">
+          <div class="detail-item"><span class="detail-icon">◷</span><div><small>CUÁNDO</small><strong>Sábados · 18:30 a 21:30 hs.</strong></div></div>
+          <div class="detail-item"><span class="detail-icon">⌖</span><div><small>DÓNDE</small><strong>Sociedad de Fomento Lanusense</strong><span>Alzaga 2752 · Lanús</span></div></div>
+          <div class="detail-item"><span class="detail-icon">✦</span><div><small>EDAD</small><strong>A partir de los 7 años</strong></div></div>
+        </div>
+        <a class="button button-outline" href="#inscripcion">¿Querés anotarte? <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="signup section-wrap" id="inscripcion">
+      <div class="section-kicker">03 / FORMULARIO DE INSCRIPCIÓN</div>
+      <div class="signup-heading">
+        <div><h2>¡Hagamos<br><em>magia!</em></h2></div>
+        <p>Completá tus datos y te contactamos para contarte más sobre las clases.</p>
+      </div>
+      <form id="signup-form" novalidate>
+        <div class="form-grid">
+          <label>Nombre<input type="text" name="nombre" autocomplete="given-name" placeholder="Tu nombre" required></label>
+          <label>Apellido<input type="text" name="apellido" autocomplete="family-name" placeholder="Tu apellido" required></label>
+          <label class="age-field">Edad<input type="number" name="edad" id="edad" min="1" max="99" inputmode="numeric" placeholder="Tu edad" required></label>
+          <fieldset class="experience-field">
+            <legend>¿Tenés experiencia previa en alguna de estas áreas?</legend>
+            <p class="field-hint">Podés marcar más de una opción.</p>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox" name="experiencia" value="Danza"><span>Danza</span></label>
+              <label class="check"><input type="checkbox" name="experiencia" value="Canto"><span>Canto</span></label>
+              <label class="check"><input type="checkbox" name="experiencia" value="Teatro / Actuación"><span>Teatro / Actuación</span></label>
+              <label class="check"><input type="checkbox" name="experiencia" value="Comedia musical"><span>Comedia musical</span></label>
+              <label class="check"><input type="checkbox" name="experiencia" value="Otra actividad artística"><span>Otra actividad artística</span></label>
+              <label class="check"><input type="checkbox" name="experiencia" value="Ninguna, estoy empezando"><span>No, estoy empezando</span></label>
+            </div>
+          </fieldset>
+          <label class="other-field">Si elegiste otra, ¿cuál?<input type="text" name="otra" placeholder="Contanos qué actividad"></label>
+        </div>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <button class="button button-gold submit-button" type="submit">Enviar inscripción <span aria-hidden="true">→</span></button>
+        <p class="privacy-note">Al enviar, se abrirá WhatsApp con tus datos para que puedas confirmar el mensaje.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#inicio"><span class="brand-star">✦</span> CLASES CON AGUS</a>
+    <p>El escenario te está esperando.</p>
+    <div class="footer-links"><a href="https://www.instagram.com/clasesconaguus/" target="_blank" rel="noopener noreferrer">Instagram @clasesconaguus ↗</a><a href="https://wa.me/1133462060" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+    <small>© <span id="year"></span> Clases con Agus</small>
+  </footer>
+</body>
+</html>
